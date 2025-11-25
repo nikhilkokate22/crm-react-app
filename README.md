@@ -1,6 +1,7 @@
 # CRM Frontend
 
-React 19 + Vite SPA frontend for the Spring Boot CRM backend.
+This project is a React 19 + Vite Single Page Application (SPA) that serves as the frontend client for the Spring Boot CRM Backend Service.
+It communicates with the backend using REST APIs for authentication, customer management, and lead management.
 
 ## Setup
 
